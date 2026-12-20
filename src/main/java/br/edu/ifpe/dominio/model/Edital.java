@@ -31,7 +31,7 @@ public class Edital {
 	public int getAno() {
 		return ano;
 	}
-	public void setAn(int ano) {
+	public void setAno(int ano) {
 		this.ano = ano;
 	}
 	public LocalDate getDataInicioSubmissao() {
