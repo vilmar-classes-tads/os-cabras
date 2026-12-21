@@ -2,7 +2,8 @@ package br.edu.ifpe.dominio;
 
 import br.edu.ifpe.dominio.service.CadastroUsuario;
 import br.edu.ifpe.dominio.model.Usuario;
-import br.edu.ifpe.dominio.model.repository.UsuarioRepository;
+import br.edu.ifpe.dominio.repository.UsuarioRepository;
+
 import java.util.List;
 
 public class Main {
